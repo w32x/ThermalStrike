@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/thermalstrike.png" width="112" alt="Ícone do ThermalStrike">
+  <img src="assets/thermalstrike-256.png" width="112" alt="Ícone do ThermalStrike">
 </p>
 
 <h1 align="center">ThermalStrike</h1>
@@ -64,7 +64,7 @@ ThermalStrike/
 │  ├─ icons/                ícones das telas
 │  ├─ pawnio/RyzenSMU.bin   tabela PM do SMU embutida no exe
 │  ├─ thermalstrike.ico     ícone do exe
-│  └─ thermalstrike.png     imagem deste README
+│  └─ thermalstrike-256.png     imagem deste README
 ├─ examples/                exemplos de apoio (sondar SMU e telemetria)
 ├─ src/
 │  ├─ app.rs                telas BOOST e SETTINGS, laço de 120 ms
