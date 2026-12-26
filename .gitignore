@@ -1,0 +1,20 @@
+# builds e artefatos
+target/
+build/
+*.exe
+*.dll
+*.pdb
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# capturas de verificacao
+shot_*.png
+preview.png
+
+# congelados e estado local
+*-backup-*/
+versions/
+sessao.json
+*.log

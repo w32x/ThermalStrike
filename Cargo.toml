@@ -1,0 +1,46 @@
+# idioma: TOML, arquivo: Cargo.toml, alvo: Rust egui/eframe 0.36.2 / Windows 11 x64
+[package]
+name = "thermalstrike"
+version = "1.0.0"
+edition = "2021"
+description = "ThermalStrike — controle térmico e de energia em Rust/egui"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "thermalstrike"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ThermalStrike"
+path = "src/main.rs"
+
+[dependencies]
+egui = "0.36.2"
+eframe = { version = "0.36.2", default-features = false, features = ["glow", "default_fonts", "accesskit", "links"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+embed-resource = "3"
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "0.6"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_UI_Controls",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+lto = false
+codegen-units = 16
+strip = true
+panic = "abort"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[workspace]
