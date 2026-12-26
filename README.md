@@ -88,6 +88,6 @@ ThermalStrike/
 
 ThermalStrike is a native Windows 11 app in Rust and egui for AMD Ryzen mobile APUs (Rembrandt): it reads temperature, power and clocks from the SMU through PawnIO and reapplies the STAPM/FAST/SLOW profile every 3 seconds, because the firmware goes back to stock when the PC idles. Profiles Extreme (55/70/65 W, 95 °C cap) and Maximum (70/85/70 W, 100 °C cap). No Electron and no web runtime: a single .exe calling Win32 directly. See the Portuguese sections above for the full details.
 
-<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a> · outros apps: <a href="https://github.com/w32x/ThermalStrike">ThermalStrike</a> · <a href="https://github.com/w32x/ByteClean">ByteClean</a> · <a href="https://github.com/w32x/OptiScaler">OptiScaler</a> · <a href="https://github.com/w32x/WinBoot">WinBoot</a></p>
+<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a> · outros apps: <a href="https://github.com/w32x/ThermalStrike">ThermalStrike</a> · <a href="https://github.com/w32x/ByteClean">ByteClean</a> · <a href="https://github.com/w32x/OptiScaler">OptiScaler</a> · <a href="https://github.com/w32x/WinBoot">WinBoot</a> · <a href="https://w32x.github.io/">site</a></p>
 
 <p align="center">Se este app te poupou tempo, deixa uma estrela no repositório: <a href="https://github.com/w32x/ThermalStrike/stargazers">github.com/w32x/ThermalStrike</a>.</p>
